@@ -1,0 +1,2 @@
+Put GIF/MP4 media here.
+Example: media/gifs/clip.gif
